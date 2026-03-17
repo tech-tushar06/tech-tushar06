@@ -30,6 +30,12 @@
 
 ---
 
+## 🔥 GitHub Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=tech-tushar06&theme=default)](https://git.io/streak-stats)
+
+---
+
 ## 📌 Goals
 
 * Build strong Full Stack projects for my portfolio
